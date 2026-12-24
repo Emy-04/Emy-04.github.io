@@ -189,32 +189,8 @@
     .info-card h4 { font-size: .68rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--terra); margin-bottom: .5rem; }
     .info-card p { font-size: .88rem; color: var(--body); line-height: 1.6; }
 
-    /* GRAD PROJECT */
-    #gradproject { background: var(--bg); }
-    .gp-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-top: 3px solid var(--terra); padding: 2.6rem;
-      position: relative; overflow: hidden;
-    }
-    .gp-top { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.2rem; }
-    .gp-title-wrap { display: flex; align-items: center; gap: .9rem; flex-wrap: wrap; }
-    .gp-title { font-family: var(--serif); font-size: 1.7rem; color: var(--ink); }
-    .gp-grade {
-      font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
-      background: var(--teal); color: #fff; padding: .3rem .8rem; border-radius: 2px;
-    }
-    .gp-sub { font-size: .85rem; color: var(--muted); margin-bottom: 1.4rem; }
-    .gp-desc { font-size: .92rem; color: var(--body); line-height: 1.8; margin-bottom: 1.4rem; max-width: 760px; }
-    .gp-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; margin-bottom: 1.4rem; }
-    .gp-label { font-size: .68rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: var(--terra); margin-bottom: .5rem; }
-    .gp-row ul { list-style: none; }
-    .gp-row li { font-size: .87rem; color: var(--body); padding: .18rem 0 .18rem 1.2rem; position: relative; line-height: 1.55; }
-    .gp-row li::before { content: '›'; position: absolute; left: 0; color: var(--teal); }
-    .gp-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1.6rem; }
-    .gp-links { display: flex; gap: 1rem; flex-wrap: wrap; }
-
     /* SKILLS */
-    #skills { background: var(--bg2); }
+    #skills { background: var(--bg); }
     .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
     .skill-card {
       background: var(--surface); border: 1px solid var(--border);
@@ -233,21 +209,13 @@
     .skill-card p { font-size: .85rem; color: var(--muted); line-height: 1.65; }
 
     /* EXPERIENCE */
-    #experience { background: var(--bg); }
-    .exp-group { margin-bottom: 3rem; }
-    .exp-group:last-child { margin-bottom: 0; }
-    .exp-group-title {
-      font-size: .72rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase;
-      color: var(--teal); margin-bottom: 1.6rem; display: flex; align-items: center; gap: .8rem;
-    }
-    .exp-group-title::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+    #experience { background: var(--bg2); }
     .timeline { position: relative; padding-left: 2.4rem; }
     .timeline::before {
       content: ''; position: absolute; left: 4px; top: 8px; bottom: 0;
       width: 1px; background: linear-gradient(to bottom, var(--teal), rgba(29,106,106,0));
     }
     .tl-item { position: relative; padding-bottom: 2.8rem; }
-    .tl-item:last-child { padding-bottom: 0; }
     .tl-item::before {
       content: ''; position: absolute; left: -2.4rem; top: 6px;
       width: 10px; height: 10px; border-radius: 50%;
@@ -262,7 +230,7 @@
     .tl-bullets li::before { content: '›'; position: absolute; left: 0; color: var(--teal); font-size: 1rem; line-height: 1.4; }
 
     /* PROJECTS */
-    #projects { background: var(--bg2); }
+    #projects { background: var(--bg); }
     .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
     .project-card {
       background: var(--surface); border: 1px solid var(--border);
@@ -284,8 +252,12 @@
     }
     .project-link:hover { color: var(--terra); gap: .7rem; }
 
+    .earlier { margin-top: 2rem; font-size: .85rem; color: var(--muted); }
+    .earlier a { color: var(--teal); white-space: nowrap; }
+    .tl-company a { color: var(--teal); }
+
     /* CERTS */
-    #certifications { background: var(--bg); }
+    #certifications { background: var(--bg2); }
     .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.1rem; }
     .cert-card {
       display: flex; align-items: flex-start; gap: 1.1rem;
@@ -345,7 +317,6 @@
       .skills-grid { grid-template-columns: 1fr 1fr; }
       .projects-grid { grid-template-columns: 1fr; }
       .hero-stats { gap: 1.5rem; flex-wrap: wrap; }
-      .gp-row { grid-template-columns: 1fr; }
       footer { flex-direction: column; gap: .4rem; text-align: center; padding: 1.4rem; }
     }
     @media (max-width: 600px) {
@@ -359,7 +330,6 @@
   <div class="nav-logo">Emy <span>Ihab</span></div>
   <div class="nav-links">
     <a href="#about">About</a>
-    <a href="#gradproject">Grad Project</a>
     <a href="#skills">Skills</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
@@ -378,18 +348,19 @@
   <div class="hero-content">
     <div class="eyebrow">Open to opportunities</div>
     <h1 class="hero-name">Emy Ihab<br><em>Fayez</em></h1>
-    <p class="hero-role">Software Engineering Graduate · Full-Stack Developer · Java &amp; Spring Boot · Open to Work</p>
-    <p class="hero-desc">Recent Computer Science &amp; AI graduate passionate about building scalable software solutions. Experienced in Flutter, Java (Spring Boot, Java EE), ASP.NET Core, Angular, and SQL through 4 internships, freelance delivery, and 12+ academic and personal projects. I enjoy solving real-world problems, collaborating with teams, and continuously learning new technologies — currently seeking opportunities as a Software Engineer or Backend Developer.</p>
+    <p class="hero-role">Software Engineer · Flutter Developer · Odoo Developer</p>
+    <p class="hero-desc">Computer Science &amp; AI graduate building Flutter apps, ASP.NET Core systems, Spring Boot microservices, and Odoo modules.</p>
     <div class="hero-cta">
-      <a href="#gradproject" class="btn-fill">Grad Project →</a>
+      <a href="#projects" class="btn-fill">View Projects →</a>
       <a href="https://github.com/Emy-04" target="_blank" class="btn-ghost">GitHub ↗</a>
       <a href="https://www.linkedin.com/in/emy-ehab/" target="_blank" class="btn-ghost">LinkedIn ↗</a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=emy.ehab73@gmail.com" target="_blank" rel="noopener" class="btn-ghost">Email ↗</a>
     </div>
     <div class="hero-stats">
-      <div><div class="stat-num">12<sup>+</sup></div><div class="stat-label">Projects</div></div>
-      <div><div class="stat-num">4<sup>+</sup></div><div class="stat-label">Internships</div></div>
-      <div><div class="stat-num">3.35<sup>/4</sup></div><div class="stat-label">GPA · B+</div></div>
-      <div><div class="stat-num">5<sup>+</sup></div><div class="stat-label">Certifications</div></div>
+      <div><div class="stat-num">7</div><div class="stat-label">Projects</div></div>
+      <div><div class="stat-num">3</div><div class="stat-label">Internships</div></div>
+      <div><div class="stat-num">3.35<sup>/4</sup></div><div class="stat-label">GPA</div></div>
+      <div><div class="stat-num">4</div><div class="stat-label">Certifications</div></div>
     </div>
   </div>
 </section>
@@ -401,15 +372,15 @@
     <h2 class="sec-title">About Me</h2>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>I'm a Software Engineering student at Cairo University's Faculty of Computer Science and Artificial Intelligence, graduating August 2026.</p>
+        <p>I'm a Computer Science &amp; AI graduate from Cairo University, with experience across mobile and web engineering.</p>
         <blockquote class="pq">"Building smart, scalable software with passion and precision."</blockquote>
-        <p>I specialize in cross-platform mobile development with Flutter, full-stack web applications, and backend REST services. Driven by curiosity — whether exploring new technologies, designing better UX, or improving architecture.</p>
+        <p>I build Flutter apps with BLoC and clean architecture, ASP.NET Core systems on SQL Server, and Java Spring Boot microservices containerized with Docker. I'm currently training as an Odoo ERP Developer at NTI, and I'm targeting Software Engineer, Backend Developer, and Flutter Developer roles.</p>
         <p>When I'm not coding, I enjoy reading about technology trends, solving logic puzzles, and learning new skills.</p>
       </div>
       <div class="info-cards">
         <div class="info-card reveal d1">
           <h4>Education</h4>
-          <p>B.Sc. Computer Science &amp; AI<br>Cairo University · GPA 3.35/4.0 (B+)<br>Sep 2022 – Expected Aug 2026</p>
+          <p>B.Sc. Computer Science &amp; AI<br>Cairo University · GPA 3.35/4.0 (Very Good with Honors)<br>Sep 2022 – Aug 2026</p>
         </div>
         <div class="info-card reveal d2">
           <h4>Languages</h4>
@@ -424,66 +395,18 @@
   </div>
 </section>
 
-<!-- GRADUATION PROJECT -->
-<section id="gradproject">
-  <div class="si">
-    <div class="sec-eyebrow">Graduation Project</div>
-    <h2 class="sec-title">FocusShift</h2>
-    <div class="gp-card reveal">
-      <div class="gp-top">
-        <div class="gp-title-wrap">
-          <div class="gp-title">FocusShift — Privacy-First VS Code Extension</div>
-          <span class="gp-grade">Grade: A</span>
-        </div>
-      </div>
-      <div class="gp-sub">Cairo University · Faculty of Computing &amp; AI · Academic Year 2025–2026 · Team of 5</div>
-      <p class="gp-desc">A privacy-first VS Code extension that solves a real developer pain point: context-switching. It automatically detects interruptions (window blur or inactivity), locally saves the developer's exact working context, and restores it the moment they return — with an AI-generated summary and audio cue. All processing is 100% local and offline; no code ever leaves the developer's machine.</p>
-      <div class="gp-row">
-        <div>
-          <div class="gp-label">My Role</div>
-          <ul>
-            <li>Built the configurable audio chime notification service</li>
-            <li>Contributed to VS Code Extension API research &amp; early prototyping</li>
-            <li>Fixed a config-key bug that caused the LLM branch to always run regardless of settings</li>
-            <li>Fixed a missing command registration that silently broke the restore button</li>
-            <li>Contributed to cross-platform performance benchmarking (50 runs × Windows/macOS/Linux)</li>
-            <li>Presented core technical sections at the graduation defense</li>
-          </ul>
-        </div>
-        <div>
-          <div class="gp-label">Key Results</div>
-          <ul>
-            <li>Sub-one-second context restoration on all target platforms</li>
-            <li>13/13 functional test cases passed across 3 operating systems</li>
-            <li>100% local &amp; offline — zero external data transmission</li>
-            <li>Positive usability results from a 5-developer field study</li>
-          </ul>
-        </div>
-      </div>
-      <div class="gp-tags">
-        <span class="tag">TypeScript</span><span class="tag">VS Code Extension API</span>
-        <span class="tag">Node.js</span><span class="tag">Ollama (LLM)</span>
-        <span class="tag">Memento API</span><span class="tag">Jest</span>
-      </div>
-      <div class="gp-links">
-        <a href="https://github.com/Mariammazen147/FocusShift" target="_blank" class="project-link">View on GitHub →</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- SKILLS -->
 <section id="skills">
   <div class="si">
     <div class="sec-eyebrow">What I work with</div>
     <h2 class="sec-title">Technical Skills</h2>
     <div class="skills-grid">
-      <div class="skill-card reveal"><span class="sk-icon">📱</span><h3>Mobile</h3><p>Flutter · Dart · BLoC · Cross-platform (Android, iOS, Desktop, Web)</p></div>
-      <div class="skill-card reveal d1"><span class="sk-icon">🌐</span><h3>Web &amp; Backend</h3><p>ASP.NET Core · Spring Boot · Java EE · Angular · PHP · Node.js · jQuery</p></div>
-      <div class="skill-card reveal d2"><span class="sk-icon">💾</span><h3>Databases</h3><p>MySQL · Firebase · SQL Server</p></div>
-      <div class="skill-card reveal"><span class="sk-icon">⌨️</span><h3>Languages</h3><p>Dart · C# · Java · Python · JavaScript · TypeScript · PHP · C++ · C</p></div>
-      <div class="skill-card reveal d1"><span class="sk-icon">🛠️</span><h3>Tools &amp; DevOps</h3><p>Git · Docker · RabbitMQ · OpenShift · Linux · OWASP ZAP · Jira</p></div>
-      <div class="skill-card reveal d2"><span class="sk-icon">🔐</span><h3>Security &amp; Enterprise</h3><p>OWASP · JAAS · JMS · JPA · JAX-RS · EJBs · Microservices · Prompt Injection</p></div>
+      <div class="skill-card reveal"><span class="sk-icon">⌨️</span><h3>Languages</h3><p>Java · C# · TypeScript · Dart · Python · JavaScript · HTML · CSS</p></div>
+      <div class="skill-card reveal d1"><span class="sk-icon">🧩</span><h3>Frameworks &amp; Libraries</h3><p>Spring Boot · ASP.NET Core · Flutter · Node.js</p></div>
+      <div class="skill-card reveal d2"><span class="sk-icon">💾</span><h3>Databases</h3><p>MySQL · SQL Server · Firebase</p></div>
+      <div class="skill-card reveal"><span class="sk-icon">🏢</span><h3>Odoo ERP</h3><p>Python · ORM · Views · Security · Wizards · QWeb · PostgreSQL · XML-RPC · JSON-RPC</p></div>
+      <div class="skill-card reveal d1"><span class="sk-icon">🛠️</span><h3>Tools</h3><p>Git · Docker · Linux · Jira · Bugzilla · OWASP ZAP</p></div>
+      <div class="skill-card reveal d2"><span class="sk-icon">📐</span><h3>Practices</h3><p>Clean architecture · BLoC · Microservices · REST APIs · OOP</p></div>
     </div>
   </div>
 </section>
@@ -492,77 +415,53 @@
 <section id="experience">
   <div class="si">
     <div class="sec-eyebrow">Where I've worked</div>
-    <h2 class="sec-title">Experience</h2>
-
-    <div class="exp-group">
-      <div class="exp-group-title">Internships</div>
-      <div class="timeline">
-        <div class="tl-item reveal">
-          <div class="tl-date">Jun 2025 – Dec 2025</div>
-          <div class="tl-role">Flutter Mobile Developer Intern</div>
-          <div class="tl-company">Digital Egypt Pioneers Initiative — Ministry of Communication &amp; IT</div>
-          <ul class="tl-bullets">
-            <li>Built Flutter/Dart mobile apps across 3 shipped features applying BLoC state management, reducing widget rebuild overhead by ~40%</li>
-            <li>Developed responsive layouts supporting 4 screen breakpoints (mobile, tablet, desktop, web)</li>
-            <li>Implemented feature-complete UI screens from Figma designs, maintaining pixel-level consistency across iOS and Android</li>
-          </ul>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-date">Aug 2024</div>
-          <div class="tl-role">Web Development Intern</div>
-          <div class="tl-company">MCV — Web &amp; Software Solutions</div>
-          <ul class="tl-bullets">
-            <li>Built ASP.NET Core MVC modules with SQL Server CRUD APIs, applying OOP design principles across 5+ controllers</li>
-            <li>Delivered 3+ data-driven web pages using C# and ASP.NET Core, integrating dynamic SQL queries</li>
-          </ul>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-date">Jul 2024</div>
-          <div class="tl-role">Web Development Intern</div>
-          <div class="tl-company">Mintra</div>
-          <ul class="tl-bullets">
-            <li>Built 5+ ASP.NET Razor views with server-side data binding and client/server form validation, streamlining internal data-entry workflows</li>
-            <li>Implemented form validation across 5+ ASP.NET views, cutting data-entry errors by 30%</li>
-          </ul>
-        </div>
-        <div class="tl-item reveal">
-          <div class="tl-date">Jul 2023</div>
-          <div class="tl-role">Web Development Intern</div>
-          <div class="tl-company">MCV — Web &amp; Software Solutions</div>
-          <ul class="tl-bullets">
-            <li>Delivered 3+ responsive, data-driven ASP.NET Core pages with SQL Server CRUD integration, supporting internal workflow tools</li>
-          </ul>
-        </div>
+    <h2 class="sec-title">Work Experience</h2>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-date">2026 – Present</div>
+        <div class="tl-role">Odoo ERP Developer Trainee</div>
+        <div class="tl-company">National Telecommunication Institute (NTI)</div>
+        <ul class="tl-bullets">
+          <li>Completing a 420-hour accelerated program: 294 hours of Odoo ERP technical training plus 126 hours of career development</li>
+          <li>Building and customizing Odoo modules in Python: ORM, views, security and access rights, wizards, and QWeb reports on PostgreSQL</li>
+          <li>Integrating Odoo with external systems via XML-RPC, JSON-RPC, and REST APIs, and automating ERP workflows with n8n and AI agents</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="exp-group">
-      <div class="exp-group-title">Freelance</div>
-      <div class="timeline">
-        <div class="tl-item reveal">
-          <div class="tl-date">2024 – Present</div>
-          <div class="tl-role">Freelance Flutter Developer</div>
-          <div class="tl-company">Nafezly Platform (nafezly.com)</div>
-          <ul class="tl-bullets">
-            <li>Delivered 2 Flutter mobile application projects for clients through the Nafezly freelancing platform, covering full development lifecycle from UI implementation to final delivery</li>
-            <li>Built cross-platform apps with clean architecture, state management, and responsive design across Android and iOS</li>
-          </ul>
-        </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">Jan 2024 – Present</div>
+        <div class="tl-role">Freelance Flutter Developer</div>
+        <div class="tl-company"><a href="https://nafezly.com" target="_blank" rel="noopener">Nafezly Platform ↗</a></div>
+        <ul class="tl-bullets">
+          <li>Delivered 2 cross-platform client apps for Android and iOS with BLoC and clean architecture, from UI implementation to final delivery</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="exp-group">
-      <div class="exp-group-title">Academic Projects</div>
-      <div class="timeline">
-        <div class="tl-item reveal">
-          <div class="tl-date">2022 – 2026</div>
-          <div class="tl-role">Graduation Project &amp; 12+ Course Projects</div>
-          <div class="tl-company">Cairo University — Faculty of Computing &amp; AI</div>
-          <ul class="tl-bullets">
-            <li>Led development of FocusShift, a graduation project VS Code extension (Grade A) — see dedicated section above</li>
-            <li>Built enterprise, mobile, ML, and security projects spanning Java EE, Spring Boot, Angular, Flutter, and Python — see Projects section below</li>
-          </ul>
-        </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">Jun 2025 – Dec 2025</div>
+        <div class="tl-role">Flutter Mobile Developer Intern</div>
+        <div class="tl-company">Digital Egypt Pioneers Initiative — Ministry of Communication &amp; IT</div>
+        <ul class="tl-bullets">
+          <li>Built Flutter/Dart apps across 3 shipped features with BLoC and clean architecture, reducing widget rebuild overhead by ~40%</li>
+          <li>Developed responsive layouts across 4 screen breakpoints (mobile, tablet, desktop, web)</li>
+          <li>Implemented UI screens from Figma designs with pixel-level consistency on iOS and Android</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">Jul 2024</div>
+        <div class="tl-role">Web Development Intern</div>
+        <div class="tl-company">Mintra</div>
+        <ul class="tl-bullets">
+          <li>Built 5+ ASP.NET Razor views with server-side data binding and form validation for internal data-entry workflows</li>
+          <li>Implemented form validation across 5+ views, cutting data-entry errors by 30%</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">Jul 2023 · Aug 2024</div>
+        <div class="tl-role">Web Development Intern</div>
+        <div class="tl-company">MCV — Web &amp; Software Solutions</div>
+        <ul class="tl-bullets">
+          <li>Built ASP.NET Core MVC modules with SQL Server CRUD APIs across 5+ controllers using OOP principles</li>
+          <li>Delivered 6+ data-driven ASP.NET Core pages with dynamic SQL Server queries for internal workflow tools</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -572,93 +471,58 @@
 <section id="projects">
   <div class="si">
     <div class="sec-eyebrow">What I've built</div>
-    <h2 class="sec-title">Other Projects</h2>
+    <h2 class="sec-title">Projects</h2>
     <div class="projects-grid">
       <div class="project-card reveal">
-        <div class="project-num">01 — Java EE</div>
-        <div class="project-title">MiniSocial — Java EE Social Network</div>
-        <p class="project-desc">Full-stack social networking REST API using Java EE with EJBs, JPA, JAX-RS, JAAS role-based security, and JMS async notifications. Features user management, friend connections, post/feed, and group membership with approval workflows.</p>
-        <div class="project-tags"><span class="tag">Java EE</span><span class="tag">EJBs</span><span class="tag">JPA</span><span class="tag">JAX-RS</span><span class="tag">JAAS</span><span class="tag">JMS</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
+        <div class="project-num">01 — TypeScript · Graduation Project · Grade A</div>
+        <div class="project-title">FocusShift</div>
+        <p class="project-desc">Privacy-first VS Code extension that detects interruptions and restores your working context 100% offline, with an AI summary and audio cue. Sub-second restore (280–330 ms average). Team of 5.</p>
+        <div class="project-tags"><span class="tag">TypeScript</span><span class="tag">VS Code API</span><span class="tag">Node.js</span><span class="tag">Ollama</span><span class="tag">Jest</span></div>
+        <a href="https://github.com/Mariammazen147/FocusShift" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
       </div>
       <div class="project-card reveal d1">
-        <div class="project-num">02 — Microservices</div>
+        <div class="project-num">02 — Java · Microservices</div>
         <div class="project-title">Home Services Marketplace</div>
-        <p class="project-desc">Microservices-based platform with 4 independent services (user, booking, catalog, notification) communicating via RabbitMQ. Fully containerized with Docker Compose including multiple MySQL instances.</p>
-        <div class="project-tags"><span class="tag">Spring Boot</span><span class="tag">Microservices</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">MySQL</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
+        <p class="project-desc">Four independent Spring Boot services (user, booking, catalog, notification) communicating via RabbitMQ, containerized with Docker Compose and isolated MySQL instances.</p>
+        <div class="project-tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">RabbitMQ</span><span class="tag">Docker</span><span class="tag">MySQL</span></div>
       </div>
       <div class="project-card reveal d2">
-        <div class="project-num">03 — Security</div>
-        <div class="project-title">Vulnerable LLM — OWASP LLM Top 10</div>
-        <p class="project-desc">Discovered prompt injection, hardcoded secrets, and missing output validation in a Groq-based LLM chatbot. Applied role separation, injection pattern detection, and environment-based secret management as fixes.</p>
-        <div class="project-tags"><span class="tag">Python</span><span class="tag">Groq API</span><span class="tag">OWASP LLM</span><span class="tag">Secure Coding</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
+        <div class="project-num">03 — Flutter · Team Project</div>
+        <div class="project-title">PlanMate — Events Planner</div>
+        <p class="project-desc">Collaborative events app with real-time sync and secure login. I owned the Event Details and User Events List screens.</p>
+        <div class="project-tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Firebase</span></div>
+        <a href="https://github.com/mahmoud-bayoumi/PlanMate-depi-graduation-project" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
       </div>
       <div class="project-card reveal">
-        <div class="project-num">04 — Security</div>
-        <div class="project-title">Security Vulnerability Assessment</div>
-        <p class="project-desc">Performed full vulnerability scan using OWASP ZAP; identified and mitigated 5+ vulnerabilities including SQL injection, XSS, insecure session management, and missing input validation with before/after code fixes.</p>
-        <div class="project-tags"><span class="tag">OWASP ZAP</span><span class="tag">PHP</span><span class="tag">SQL Injection</span><span class="tag">XSS</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
+        <div class="project-num">04 — Python · Machine Learning</div>
+        <div class="project-title">Material Stream Identification</div>
+        <p class="project-desc">Automated waste-sorting system using SVM and k-NN, with 85%+ validation accuracy across 7 categories, OpenCV augmentation, and real-time camera classification.</p>
+        <div class="project-tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">OpenCV</span></div>
+        <a href="https://github.com/Mariam2026/machine-learning" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
       </div>
       <div class="project-card reveal d1">
-        <div class="project-num">05 — Flutter</div>
-        <div class="project-title">PlanMate — Collaborative Events Planner</div>
-        <p class="project-desc">Cross-platform Flutter & Firebase app for real-time collaborative event planning. Owned Event Details and User Events List screens with Firebase Firestore real-time sync and Cloud Messaging push notifications.</p>
-        <div class="project-tags"><span class="tag">Flutter</span><span class="tag">Firebase</span><span class="tag">Firestore</span><span class="tag">Dart</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
+        <div class="project-num">05 — Odoo · In Progress</div>
+        <div class="project-title">Real Estate Management</div>
+        <p class="project-desc">Custom module for properties, tenants, leases, payments, and maintenance, with access groups, wizards, tenant portals, QWeb PDF reports, and REST / RPC APIs.</p>
+        <div class="project-tags"><span class="tag">Python</span><span class="tag">Odoo</span><span class="tag">PostgreSQL</span><span class="tag">QWeb</span></div>
+        <a href="https://github.com/Emy-04/real_estate_project" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
       </div>
       <div class="project-card reveal d2">
-        <div class="project-num">06 — ML</div>
-        <div class="project-title">Material Stream Identification System</div>
-        <p class="project-desc">Automated waste-sorting ML system using SVM and k-NN classifiers achieving 85%+ validation accuracy across 7 material categories. Implemented 30% data augmentation pipeline with real-time camera classification.</p>
-        <div class="project-tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">SVM</span><span class="tag">k-NN</span><span class="tag">OpenCV</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
+        <div class="project-num">06 — Odoo 17 · Team · In Progress</div>
+        <div class="project-title">Hospital Management System</div>
+        <p class="project-desc">Developing the Doctor Management module of a 7-module team system.</p>
+        <div class="project-tags"><span class="tag">Odoo 17</span><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">XML</span></div>
+        <a href="https://github.com/mernaelia/Hospital-Management-System" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
       </div>
       <div class="project-card reveal">
-        <div class="project-num">07 — Security</div>
-        <div class="project-title">Classical & Modern Cryptography Tool</div>
-        <p class="project-desc">Implemented Monoalphabetic, Vigenere, and Transposition ciphers with file I/O. Built a full DES implementation displaying all 16 Feistel rounds and key scheduling steps for educational purposes.</p>
-        <div class="project-tags"><span class="tag">Java 21</span><span class="tag">Maven</span><span class="tag">DES</span><span class="tag">OOP</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
-      </div>
-      <div class="project-card reveal d1">
-        <div class="project-num">08 — Full-Stack</div>
-        <div class="project-title">EventPlanner — Event Scheduling System</div>
-        <p class="project-desc">Full-stack event scheduling platform with Angular frontend. Containerized all three layers (frontend, backend, database) with Docker and deployed on OpenShift. Includes RSVP tracking and advanced search APIs.</p>
-        <div class="project-tags"><span class="tag">Angular</span><span class="tag">Docker</span><span class="tag">OpenShift</span><span class="tag">MySQL</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
-      </div>
-      <div class="project-card reveal d2">
-        <div class="project-num">09 — Flutter</div>
-        <div class="project-title">TMDB Movie Explorer App</div>
-        <p class="project-desc">Cross-platform Flutter app integrating the TMDB REST API with BLoC state management across 4 responsive breakpoints. Browse, search, and favorite movies with smooth cross-platform UX.</p>
-        <div class="project-tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">BLoC</span><span class="tag">REST API</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
-      </div>
-      <div class="project-card reveal">
-        <div class="project-num">10 — C# / Web</div>
-        <div class="project-title">Student Registration System</div>
-        <p class="project-desc">Full-stack course registration portal with C#, ASP.NET Core MVC, and SQL Server with real-time concurrent seat tracking and automated course management for students.</p>
-        <div class="project-tags"><span class="tag">C#</span><span class="tag">ASP.NET</span><span class="tag">SQL Server</span><span class="tag">jQuery</span></div>
-        <a href="https://github.com/Emy-04/-Student-Registration-System-Demo" target="_blank" class="project-link">View on GitHub →</a>
-      </div>
-      <div class="project-card reveal d1">
-        <div class="project-num">11 — Java</div>
-        <div class="project-title">Spring Boot Travel Agency API</div>
-        <p class="project-desc">Architected Java Spring Boot REST APIs with MySQL and Controller-Service-Repository layered architecture for 5+ booking entities and 15+ endpoints.</p>
-        <div class="project-tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">REST API</span></div>
-        <a href="https://github.com/Emy-04/-Spring-Boot-Travel-Agency-Application" target="_blank" class="project-link">View on GitHub →</a>
-      </div>
-      <div class="project-card reveal d2">
-        <div class="project-num">12 — Multiplayer</div>
-        <div class="project-title">Multiplayer Trivia Game</div>
-        <p class="project-desc">Client-server multiplayer trivia game using Java socket programming and multithreading. Supports team vs team mode, real-time scoring, countdown timers, and file-based question bank with multiple difficulty levels.</p>
-        <div class="project-tags"><span class="tag">Java</span><span class="tag">Sockets</span><span class="tag">Multithreading</span><span class="tag">TCP</span></div>
-        <a href="https://github.com/Emy-04" target="_blank" class="project-link">View on GitHub →</a>
+        <div class="project-num">07 — Odoo · Team · In Progress</div>
+        <div class="project-title">School Management System</div>
+        <p class="project-desc">Developing a school management module on the Odoo framework as part of a team project.</p>
+        <div class="project-tags"><span class="tag">Odoo</span><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">XML</span></div>
+        <a href="https://github.com/basmala352004/school_system" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
       </div>
     </div>
+    <p class="earlier">Earlier work: <a href="https://github.com/Emy-04/-Spring-Boot-Travel-Agency-Application" target="_blank" rel="noopener">Spring Boot Travel Agency API ↗</a> · <a href="https://github.com/Emy-04/-Student-Registration-System-Demo" target="_blank" rel="noopener">Student Registration System ↗</a> · <a href="https://github.com/Emy-04/Library-Management-" target="_blank" rel="noopener">Library Management System ↗</a> · <a href="https://github.com/Emy-04/Taafi-UIUX" target="_blank" rel="noopener">Taafi (تعافي) UI/UX Design ↗</a></p>
   </div>
 </section>
 
@@ -672,21 +536,21 @@
         <div class="cert-icon-wrap">🏆</div>
         <div><div class="cert-title">ISTQB Foundation Certificate in Software Testing</div><div class="cert-issuer">ESTB · Dec 2025</div></div>
       </a>
-      <a href="https://drive.google.com/file/d/1flLj92Ts-BueKOnBMN6Sr6lHB3OwWXBT/view?usp=sharing" target="_blank" class="cert-card reveal d1">
-        <div class="cert-icon-wrap">📱</div>
-        <div><div class="cert-title">DEPI — Cross-Platform Mobile App Developer</div><div class="cert-issuer">Digital Egypt Pioneers Initiative · Jun–Dec 2025</div></div>
-      </a>
-      <div class="cert-card reveal d2">
+      <div class="cert-card reveal d1">
         <div class="cert-icon-wrap">🎓</div>
         <div><div class="cert-title">Java EE — Red Hat Academy</div><div class="cert-issuer">Red Hat · 2025</div></div>
       </div>
-      <div class="cert-card reveal">
+      <div class="cert-card reveal d2">
         <div class="cert-icon-wrap">🔴</div>
         <div><div class="cert-title">Red Hat OpenShift Badge</div><div class="cert-issuer">Red Hat Academy · 2025</div></div>
       </div>
+      <a href="https://drive.google.com/file/d/1flLj92Ts-BueKOnBMN6Sr6lHB3OwWXBT/view?usp=sharing" target="_blank" class="cert-card reveal">
+        <div class="cert-icon-wrap">📱</div>
+        <div><div class="cert-title">DEPI — Cross-Platform Mobile App Developer</div><div class="cert-issuer">Digital Egypt Pioneers Initiative · Jun–Dec 2025</div></div>
+      </a>
       <div class="cert-card reveal d1">
         <div class="cert-icon-wrap">🏅</div>
-        <div><div class="cert-title">ECPC — Certificate of Achievement</div><div class="cert-issuer">Egyptian Collegiate Programming Contest · Aug 2025</div></div>
+        <div><div class="cert-title">ECPC Certificate of Achievement</div><div class="cert-issuer">Egyptian Collegiate Programming Contest · Aug 2025</div></div>
       </div>
     </div>
   </div>
@@ -697,11 +561,12 @@
   <div class="si" style="text-align:center;">
     <div class="sec-eyebrow">Get in touch</div>
     <h2 class="sec-title">Let's Work Together</h2>
-    <p class="contact-sub">Open to internships, freelance projects, and full-time roles. Feel free to reach out!</p>
+    <p class="contact-sub">Open to full-time roles and freelance projects. Feel free to reach out!</p>
     <div class="contact-links">
-      <a href="mailto:emy.ehab73@gmail.com" class="contact-link">✉ emy.ehab73@gmail.com</a>
+      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=emy.ehab73@gmail.com" target="_blank" rel="noopener" class="contact-link">✉ emy.ehab73@gmail.com</a>
       <a href="https://www.linkedin.com/in/emy-ehab/" target="_blank" class="contact-link">in LinkedIn</a>
       <a href="https://github.com/Emy-04" target="_blank" class="contact-link">⌥ GitHub</a>
+      <a href="https://emy-04.github.io/" class="contact-link">⌂ Portfolio</a>
       <a href="tel:+201277673422" class="contact-link">☎ +20 127 767 3422</a>
     </div>
   </div>
